@@ -1,0 +1,15 @@
+APEX GARAGE - SITIO RECONSTRUIDO
+
+SUBIDA A GITHUB Y VERCEL
+1. Descomprime este ZIP.
+2. Sube todos los archivos y la carpeta estilos a la raíz del repositorio.
+3. Asegúrate de que index.html quede directamente en la raíz del repositorio.
+4. En Vercel selecciona Framework Preset: Other.
+5. Root Directory: ./
+6. Build Command: vacío.
+7. Output Directory: ./
+8. Guarda y ejecuta Deploy o Redeploy.
+
+El CSS está en estilos/estilos.css. Las imágenes de muestra usan Unsplash por internet.
+Revisa los nombres, teléfonos, correo y dirección de ejemplo antes de publicar.
+El formulario usa mailto: abre el programa de correo del visitante; no guarda formularios en una base de datos.
